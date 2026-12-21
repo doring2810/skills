@@ -1,0 +1,7 @@
+{
+  "name": "coupang-review",
+  "version": "1.1.2",
+  "description": "Write honest Korean Coupang 체험단 (product tester) reviews from product info and the user's own experience notes, with the required sponsorship disclosure.",
+  "license": "MIT",
+  "skills": "./"
+}
