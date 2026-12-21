@@ -35,6 +35,7 @@ AI 코딩 에이전트를 위한 **스킬** 모음입니다. 스킬은 특정 �
 
 | 스킬 | 설명 |
 | ---- | ---- |
+| [`coupang-review`](skills/coupang-review/README.md) | 직접 써 본 경험 메모를 바탕으로 무료 제공 표시 문구를 넣은 쿠팡체험단 리뷰를 솔직하게 작성합니다. |
 | [`create-prd`](skills/create-prd/README.ko.md) | 사용자 제공 맥락과 인터뷰를 바탕으로 제품 요구 사항 문서(PRD)를 작성하거나 업데이트하고, 부족한 세부 정보를 보완합니다. |
 | [`create-tdd`](skills/create-tdd/README.ko.md) | 필수 PRD와 TRD를 바탕으로 기술 설계 문서(TDD)를 작성하거나 업데이트합니다. 설계 제안과 적응형 인터뷰를 진행하고 기존 ADR을 참조합니다. |
 | [`create-trd`](skills/create-trd/README.ko.md) | 적응형 인터뷰를 통해 PRD의 보완 문서인 기술 요구 사항 문서(TRD)를 작성하거나 업데이트합니다. PRD가 없으면 먼저 작성할지 확인합니다. |
